@@ -7,17 +7,17 @@
 
 ## Aero Peek Button
 
-TranslucentTB has an option to hide it, resulting in a better appearance when the desktop. It also offers a dynamic option, which allows to hide it only when there is no maximised window.
-<!-- TODO: insert gif here -->
+TranslucentTB has an option to hide it, resulting in a better appearance when on the desktop. It also offers a dynamic option, which allows to hide it only when there is no maximised window.
+![animation](https://files.charlesmilette.net/ExtralargeVainAnnelid)
 
 
 ## Color
 
 TranslucentTB's color picker offers live preview, so you can try a bunch of color options easily.
-<!-- TODO: insert gif here -->
+![animation](https://files.charlesmilette.net/FragrantPeriodicGander)
 
 If the taskbar elements show up with a different coloring, make sure to turn off the accent color on the taskbar, under "Settings" > "Personalization" > "Colors".
-<!-- TODO: insert gif here -->
+![animation](https://files.charlesmilette.net/FewTrivialHylaeosaurus)
 
 
 ## Timeline, Task View, People, Windows Ink Workspace and touch keyboard buttons

@@ -28,4 +28,5 @@ You can hide them by right-clicking on the taskbar and then unchecking the appro
 
 ## Action Center, IME and other system buttons
 
-<!-- TODO -->
+You can hide them by going into "Settings" > "Personalization" > "Taskbar" > "Turn system icons on or off".
+![animation](https://files.charlesmilette.net/HoarseLuckyKingfisher)

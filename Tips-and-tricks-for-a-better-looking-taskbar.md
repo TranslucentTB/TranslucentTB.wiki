@@ -1,6 +1,6 @@
 ## Cortana (and search box)
 
-* [You can make the search box's background transparent.](https://winaero.com/blog/set-transparent-background-cortana/)
+* [~~You can make the search box's background transparent.~~](https://winaero.com/blog/set-transparent-background-cortana/) (Removed since 1803)
 * Alternatively, you can hide the search box by right-clicking on the taskbar and then picking on option from the "Cortana" submenu.
 
 ![animation](https://files.charlesmilette.net/DarkgrayDistantWaterbuck)

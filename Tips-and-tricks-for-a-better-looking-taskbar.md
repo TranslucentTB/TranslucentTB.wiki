@@ -1,30 +1,3 @@
-## Aero Peek Button
+This page has been migrated to our website, please consult the new version here: https://translucenttb.github.io/tips
 
-TranslucentTB has an option to hide it, resulting in a better appearance when on the desktop. It also offers a dynamic option, which allows to hide it only when there is no maximised window.
-
-![animation](https://files.charlesmilette.net/ExtralargeVainAnnelid)
-
-
-## Color
-
-TranslucentTB's color picker offers live preview, so you can try a bunch of color options easily.
-
-![animation](https://files.charlesmilette.net/FragrantPeriodicGander)
-
-If the taskbar elements show up with a different coloring, make sure to turn off the accent color on the taskbar, under "Settings" > "Personalization" > "Colors".
-
-![animation](https://files.charlesmilette.net/FewTrivialHylaeosaurus)
-
-
-## Timeline, Task View, Cortana, Search and other buttons
-
-You can hide them by right-clicking on the taskbar and then unchecking the appropriate option.
-
-![animation](https://files.charlesmilette.net/LustrousGregariousBluewhale)
-
-
-## Action Center, IME and other system buttons
-
-You can hide them by going into "Settings" > "Personalization" > "Taskbar" > "Turn system icons on or off".
-
-![animation](https://files.charlesmilette.net/HoarseLuckyKingfisher)
+Future versions directly open the website.

@@ -2,7 +2,7 @@
 
 TranslucentTB has an option to hide it, resulting in a better appearance when on the desktop. It also offers a dynamic option, which allows to hide it only when there is no maximised window.
 
-![animation](https://i.imgur.com/aeghIa3.gif)
+![animation](https://files.charlesmilette.net/ExtralargeVainAnneli)
 
 
 ## Color
